@@ -11,3 +11,4 @@ nav { margin: 14px 0 6px; display: flex; flex-wrap: wrap; gap: 8px; }
 nav a { padding: 5px 13px; border: 1px solid #2a3766; border-radius: 99px; text-decoration: none; font-size: 14px; }
 .sub { color: #8d98bd; margin: 0; }
 footer { margin-top: 56px; color: #6f7aa3; font-size: 13px; }
+.names { color: #8d98bd; font-size: 13px; line-height: 1.8; margin: 8px 0 0; }
